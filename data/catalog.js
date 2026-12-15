@@ -38,7 +38,7 @@ window.QH_CATALOG = [
  },
  {
   "id": "qhsdd2026",
-  "name": "Quy hoạch sử dụng đất 2026",
+  "name": "Quy hoạch sử dụng đất đến năm 2030",
   "group": "Quy hoạch sử dụng đất",
   "visible": false,
   "opacity": 0.85,

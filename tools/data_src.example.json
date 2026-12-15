@@ -3,7 +3,7 @@
  {"id":"duong_tinh_huyen","name":"Đường tỉnh, đường huyện","group":"Giao thông","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/Đường tỉnh, Đường huyện.kmz","mode":"copy","visible":false,"opacity":1},
  {"id":"qhsdd2030_gct","name":"QHSDĐ đến 2030 huyện Gò Công Tây","group":"Quy hoạch sử dụng đất","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/KET_QUA/QHSDD2030_GoCongTay_WGS84.kmz","mode":"unpack","visible":true,"opacity":0.85},
  {"id":"qhgt2026","name":"Quy hoạch giao thông 2026","group":"Giao thông","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/QHGT2026.kmz","mode":"unpack","visible":false,"opacity":0.85},
- {"id":"qhsdd2026","name":"Quy hoạch sử dụng đất 2026","group":"Quy hoạch sử dụng đất","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/QHSDD2026.kmz","mode":"unpack","visible":false,"opacity":0.85},
+ {"id":"qhsdd2026","name":"Quy hoạch sử dụng đất đến năm 2030","group":"Quy hoạch sử dụng đất","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/QHSDD2026.kmz","mode":"unpack","visible":false,"opacity":0.85},
  {"id":"qhgt2020","name":"Quy hoạch giao thông 2020","group":"Giao thông","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/QHGT2020.kmz","mode":"unpack","visible":false,"opacity":0.85},
  {"id":"hanhchinh","name":"Bản đồ hành chính","group":"Hành chính","src":"D:/G/CHINH QUYEN 2 CAP/Cac Thong tu ve dat dai hien hanh/CONVERT_BDQH_TO_KML/BDHANHCHINH.kmz","mode":"tile","visible":false,"opacity":0.8}
 ]
